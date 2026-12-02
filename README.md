@@ -30,7 +30,7 @@
 | 原始目录 | `C&C++/11MaximumCommonDivisorLeastCommonMultiple` |
 | 早期聚合仓库 | [`C-CPP-Demo`](https://github.com/YuZhangWang/C-CPP-Demo) |
 | 独立仓库 | [`CppMaximumCommonDivisorLeastCommonMultiple`](https://github.com/YuZhangWang/CppMaximumCommonDivisorLeastCommonMultiple) |
-| 配套博客 | [Maximum Common Divisor Least Common Multiple](https://yuzhang.wang/project-cpp-maximum-common-divisor-least-common-multiple/) |
+| 配套博客 | [Maximum Common Divisor Least Common Multiple](https://yuzhang.wang/216-cpp-maximum-common-divisor-least-common-multiple/) |
 
 ## 目录结构
 
@@ -137,7 +137,7 @@ int main()
 
 ## 相关文章
 
-- 博客文章：[Maximum Common Divisor Least Common Multiple](https://yuzhang.wang/project-cpp-maximum-common-divisor-least-common-multiple/)
+- 博客文章：[Maximum Common Divisor Least Common Multiple](https://yuzhang.wang/216-cpp-maximum-common-divisor-least-common-multiple/)
 - GitHub 仓库：[CppMaximumCommonDivisorLeastCommonMultiple](https://github.com/YuZhangWang/CppMaximumCommonDivisorLeastCommonMultiple)
 - 项目总览：[YuZhangWang 的项目档案](https://yuzhang.wang/project/)
 
